@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "HASTE: Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering"
+version: 1.0.0
+date-released: 2026-07-01
+license: MIT
+repository-code: "https://github.com/yongbin4/HASTE"
+authors:
+  - family-names: Kim
+    given-names: Yongbin
+    email: yongbin2@ualberta.ca
+    affiliation: "Department of Computing Science, University of Alberta"
+preferred-citation:
+  type: article
+  title: "Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering"
+  authors:
+    - family-names: Kim
+      given-names: Yongbin
+      affiliation: "Department of Computing Science, University of Alberta"
+    - family-names: Talebirad
+      given-names: Yashar
+      affiliation: "University of Alberta / Alberta Machine Intelligence Institute (Amii)"
+    - family-names: "Zaïane"
+      given-names: "Osmar R."
+      affiliation: "University of Alberta / Alberta Machine Intelligence Institute (Amii)"
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2606.30911"
+  identifiers:
+    - type: other
+      value: "arXiv:2606.30911"
+      description: "arXiv identifier"
